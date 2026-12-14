@@ -1,0 +1,29 @@
+[
+  {
+    "Timestamp": "2026/12/13 5:26:37 pm GMT+3",
+    "Place name(block name)?": "Block 42",
+    "Nick name (A name that people use mostly)?": "Fb",
+    "Type": "library",
+    "Latitude and longitude": "9.6186933, 41.8394472",
+    "Short relative location": "",
+    "id": 1
+  },
+  {
+    "Timestamp": "2026/12/13 5:29:56 pm GMT+3",
+    "Place name(block name)?": "Block 1",
+    "Nick name (A name that people use mostly)?": "Collage of law moot court",
+    "Type": "other",
+    "Latitude and longitude": "9.6195287, 41.8397721",
+    "Short relative location": "",
+    "id": 2
+  },
+  {
+    "Timestamp": "2026/12/13 6:41:09 pm GMT+3",
+    "Place name(block name)?": "Block 44",
+    "Nick name (A name that people use mostly)?": "Techonology library",
+    "Type": "library",
+    "Latitude and longitude": "9.6189869, 41.8410625",
+    "Short relative location": "",
+    "id": 3
+  }
+]
