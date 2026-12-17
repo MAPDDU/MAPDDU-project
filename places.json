@@ -11,7 +11,7 @@
   {
     "Timestamp": "2026/12/13 5:29:56 pm GMT+3",
     "Place name(block name)?": "Block 1",
-    "Nick name (A name that people use mostly)?": "Collage of law moot court",
+    "Nick name (A name that people use mostly)?": "College of law moot court",
     "Type": "other",
     "Latitude and longitude": "9.6195287, 41.8397721",
     "Short relative location": "",
@@ -20,10 +20,388 @@
   {
     "Timestamp": "2026/12/13 6:41:09 pm GMT+3",
     "Place name(block name)?": "Block 44",
-    "Nick name (A name that people use mostly)?": "Techonology library",
+    "Nick name (A name that people use mostly)?": "Technology library",
     "Type": "library",
     "Latitude and longitude": "9.6189869, 41.8410625",
     "Short relative location": "",
     "id": 3
+  },
+  {
+    "Timestamp": "2026/12/15 11:48:24 am GMT+3",
+    "Place name(block name)?": "Block 17",
+    "Nick name (A name that people use mostly)?": "School of law",
+    "Type": "other",
+    "Latitude and longitude": "9.6194946, 41.8393094",
+    "Short relative location": "Beside block 1",
+    "id": 4
+  },
+  {
+    "Timestamp": "2026/12/15 11:58:47 am GMT+3",
+    "Place name(block name)?": "Block 41",
+    "Nick name (A name that people use mostly)?": "Information and communication technology directorate",
+    "Type": "other",
+    "Latitude and longitude": "9.6184005, 41.8399390",
+    "Short relative location": "In front of Enterprise cafe",
+    "id": 5
+  },
+  {
+    "Timestamp": "2026/12/15 12:00:53 pm GMT+3",
+    "Place name(block name)?": "Block 40",
+    "Nick name (A name that people use mostly)?": "Enterprise cafe",
+    "Type": "cafeteria",
+    "Latitude and longitude": "9.6182269, 41.8402274",
+    "Short relative location": "In front of information and technology directorate",
+    "id": 6
+  },
+  {
+    "Timestamp": "2026/12/15 12:06:43 pm GMT+3",
+    "Place name(block name)?": "Block 18",
+    "Nick name (A name that people use mostly)?": "DDIT HR office, law",
+    "Type": "Block",
+    "Latitude and longitude": "9.6194804, 41.8385909",
+    "Short relative location": "In front of registrar",
+    "id": 7
+  },
+  {
+    "Timestamp": "2026/12/15 12:07:57 pm GMT+3",
+    "Place name(block name)?": "Block 17",
+    "Nick name (A name that people use mostly)?": "Registrar office",
+    "Type": "office",
+    "Latitude and longitude": "9.6194751, 41.8392923",
+    "Short relative location": "",
+    "id": 8
+  },
+  {
+    "Timestamp": "2026/12/15 12:09:27 pm GMT+3",
+    "Place name(block name)?": "Block 19",
+    "Nick name (A name that people use mostly)?": "Mechanical and industrial department",
+    "Type": "Block",
+    "Latitude and longitude": "9.6197469, 41.8386871",
+    "Short relative location": "",
+    "id": 9
+  },
+  {
+    "Timestamp": "2026/12/15 12:13:00 pm GMT+3",
+    "Place name(block name)?": "Block 15",
+    "Nick name (A name that people use mostly)?": "School of computing",
+    "Type": "Block",
+    "Latitude and longitude": "9.6201392, 41.8391887",
+    "Short relative location": "",
+    "id": 10
+  },
+  {
+    "Timestamp": "2026/12/15 12:15:35 pm GMT+3",
+    "Place name(block name)?": "Block 20",
+    "Nick name (A name that people use mostly)?": "",
+    "Type": "Block",
+    "Latitude and longitude": "9.6201115, 41.8387045",
+    "Short relative location": "",
+    "id": 11
+  },
+  {
+    "Timestamp": "2026/12/15 12:16:20 pm GMT+3",
+    "Place name(block name)?": "Block 16",
+    "Nick name (A name that people use mostly)?": "",
+    "Type": "Block",
+    "Latitude and longitude": "9.6197359, 41.8387106",
+    "Short relative location": "",
+    "id": 12
+  },
+  {
+    "Timestamp": "2026/12/15 12:19:56 pm GMT+3",
+    "Place name(block name)?": "Block 21",
+    "Nick name (A name that people use mostly)?": "Architecture dept",
+    "Type": "Block",
+    "Latitude and longitude": "9.6204985, 41.8386774",
+    "Short relative location": "",
+    "id": 13
+  },
+  {
+    "Timestamp": "2026/12/15 12:22:15 pm GMT+3",
+    "Place name(block name)?": "Block 14",
+    "Nick name (A name that people use mostly)?": "",
+    "Type": "Block",
+    "Latitude and longitude": "9.6206261, 41.8391149",
+    "Short relative location": "Next to school of computing",
+    "id": 14
+  },
+  {
+    "Timestamp": "2026/12/15 1:25:42 pm GMT+3",
+    "Place name(block name)?": "Block 13",
+    "Nick name (A name that people use mostly)?": "",
+    "Type": "Block",
+    "Latitude and longitude": "9.6212493, 41.8390639",
+    "Short relative location": "In front of textile and fashion design",
+    "id": 15
+  },
+  {
+    "Timestamp": "2026/12/15 1:26:31 pm GMT+3",
+    "Place name(block name)?": "Block 22",
+    "Nick name (A name that people use mostly)?": "Fashion design and textile dept",
+    "Type": "Block",
+    "Latitude and longitude": "9.6212506, 41.8388839",
+    "Short relative location": "",
+    "id": 16
+  },
+  {
+    "Timestamp": "2026/12/15 1:28:14 pm GMT+3",
+    "Place name(block name)?": "Block 23",
+    "Nick name (A name that people use mostly)?": "Chemical and bio engineering  dept",
+    "Type": "Block",
+    "Latitude and longitude": "9.6217679, 41.8388806",
+    "Short relative location": "",
+    "id": 17
+  },
+  {
+    "Timestamp": "2026/12/15 1:30:32 pm GMT+3",
+    "Place name(block name)?": "Block 12",
+    "Nick name (A name that people use mostly)?": "",
+    "Type": "Block",
+    "Latitude and longitude": "9.6215021, 41.8392980",
+    "Short relative location": "",
+    "id": 18
+  },
+  {
+    "Timestamp": "2026/12/15 1:32:36 pm GMT+3",
+    "Place name(block name)?": "Block 11",
+    "Nick name (A name that people use mostly)?": "boarding highschool",
+    "Type": "Block",
+    "Latitude and longitude": "9.6218433, 41.8393137",
+    "Short relative location": "",
+    "id": 19
+  },
+  {
+    "Timestamp": "2026/12/15 1:34:00 pm GMT+3",
+    "Place name(block name)?": "Block 50",
+    "Nick name (A name that people use mostly)?": "",
+    "Type": "other",
+    "Latitude and longitude": "9.6221282, 41.8387310",
+    "Short relative location": "",
+    "id": 20
+  },
+  {
+    "Timestamp": "2026/12/15 1:36:19 pm GMT+3",
+    "Place name(block name)?": "Block 24",
+    "Nick name (A name that people use mostly)?": "",
+    "Type": "other",
+    "Latitude and longitude": "9.6222383, 41.8394019",
+    "Short relative location": "",
+    "id": 21
+  },
+  {
+    "Timestamp": "2026/12/15 1:39:03 pm GMT+3",
+    "Place name(block name)?": "Block 25",
+    "Nick name (A name that people use mostly)?": "",
+    "Type": "Block",
+    "Latitude and longitude": "9.6221338, 41.8397757",
+    "Short relative location": "",
+    "id": 22
+  },
+  {
+    "Timestamp": "2026/12/15 1:40:31 pm GMT+3",
+    "Place name(block name)?": "Block 30",
+    "Nick name (A name that people use mostly)?": "",
+    "Type": "other",
+    "Latitude and longitude": "9.6225100, 41.8397845",
+    "Short relative location": "",
+    "id": 23
+  },
+  {
+    "Timestamp": "2026/12/15 1:41:26 pm GMT+3",
+    "Place name(block name)?": "Block 29",
+    "Nick name (A name that people use mostly)?": "",
+    "Type": "other",
+    "Latitude and longitude": "9.6225312, 41.8401211",
+    "Short relative location": "",
+    "id": 24
+  },
+  {
+    "Timestamp": "2026/12/15 1:43:34 pm GMT+3",
+    "Place name(block name)?": "Block 26",
+    "Nick name (A name that people use mostly)?": "College of medicine and health science",
+    "Type": "Block",
+    "Latitude and longitude": "9.6221213, 41.8400839",
+    "Short relative location": "",
+    "id": 25
+  },
+  {
+    "Timestamp": "2026/12/15 1:45:27 pm GMT+3",
+    "Place name(block name)?": "Block 28",
+    "Nick name (A name that people use mostly)?": "",
+    "Type": "other",
+    "Latitude and longitude": "9.6225358, 41.8406468",
+    "Short relative location": "",
+    "id": 26
+  },
+  {
+    "Timestamp": "2026/12/15 1:48:47 pm GMT+3",
+    "Place name(block name)?": "Block 27",
+    "Nick name (A name that people use mostly)?": "Biology, statistics and chemistry dept, kidane maryam office",
+    "Type": "Block",
+    "Latitude and longitude": "9.6220912, 41.8407112",
+    "Short relative location": "",
+    "id": 27
+  },
+  {
+    "Timestamp": "2026/12/15 1:51:26 pm GMT+3",
+    "Place name(block name)?": "Block 8",
+    "Nick name (A name that people use mostly)?": "",
+    "Type": "other",
+    "Latitude and longitude": "9.6217692, 41.8400393",
+    "Short relative location": "",
+    "id": 28
+  },
+  {
+    "Timestamp": "2026/12/15 1:52:17 pm GMT+3",
+    "Place name(block name)?": "Block 10",
+    "Nick name (A name that people use mostly)?": "",
+    "Type": "Block",
+    "Latitude and longitude": "9.6217963, 41.8398156",
+    "Short relative location": "",
+    "id": 29
+  },
+  {
+    "Timestamp": "2026/12/15 1:54:13 pm GMT+3",
+    "Place name(block name)?": "Block 6",
+    "Nick name (A name that people use mostly)?": "",
+    "Type": "Block",
+    "Latitude and longitude": "9.6212529, 41.8400701",
+    "Short relative location": "",
+    "id": 30
+  },
+  {
+    "Timestamp": "2026/12/15 1:55:01 pm GMT+3",
+    "Place name(block name)?": "Block 7",
+    "Nick name (A name that people use mostly)?": "",
+    "Type": "Block",
+    "Latitude and longitude": "9.6215332, 41.8403075",
+    "Short relative location": "",
+    "id": 31
+  },
+  {
+    "Timestamp": "2026/12/15 1:56:13 pm GMT+3",
+    "Place name(block name)?": "Block 9",
+    "Nick name (A name that people use mostly)?": "",
+    "Type": "Block",
+    "Latitude and longitude": "9.6212869, 41.8398358",
+    "Short relative location": "",
+    "id": 32
+  },
+  {
+    "Timestamp": "2026/12/15 1:57:39 pm GMT+3",
+    "Place name(block name)?": "Block 5",
+    "Nick name (A name that people use mostly)?": "",
+    "Type": "Block",
+    "Latitude and longitude": "9.6207610, 41.8398163",
+    "Short relative location": "",
+    "id": 33
+  },
+  {
+    "Timestamp": "2026/12/15 1:58:23 pm GMT+3",
+    "Place name(block name)?": "Block 4",
+    "Nick name (A name that people use mostly)?": "",
+    "Type": "Block",
+    "Latitude and longitude": "9.6204761, 41.8396835",
+    "Short relative location": "",
+    "id": 34
+  },
+  {
+    "Timestamp": "2026/12/15 1:59:38 pm GMT+3",
+    "Place name(block name)?": "Block 3",
+    "Nick name (A name that people use mostly)?": "",
+    "Type": "other",
+    "Latitude and longitude": "9.6201706, 41.8398009",
+    "Short relative location": "",
+    "id": 35
+  },
+  {
+    "Timestamp": "2026/12/15 2:01:38 pm GMT+3",
+    "Place name(block name)?": "Block 2",
+    "Nick name (A name that people use mostly)?": "",
+    "Type": "Block",
+    "Latitude and longitude": "9.6198830, 41.8396956",
+    "Short relative location": "",
+    "id": 36
+  },
+  {
+    "Timestamp": "2026/12/15 2:02:31 pm GMT+3",
+    "Place name(block name)?": "Block 38",
+    "Nick name (A name that people use mostly)?": "",
+    "Type": "cafeteria",
+    "Latitude and longitude": "9.6198811, 41.8403286",
+    "Short relative location": "",
+    "id": 37
+  },
+  {
+    "Timestamp": "2026/12/15 2:09:52 pm GMT+3",
+    "Place name(block name)?": "Block 32",
+    "Nick name (A name that people use mostly)?": "Main library",
+    "Type": "library",
+    "Latitude and longitude": "9.6213649, 41.8406444",
+    "Short relative location": "",
+    "id": 38
+  },
+  {
+    "Timestamp": "2026/12/15 2:10:39 pm GMT+3",
+    "Place name(block name)?": "Block 31",
+    "Nick name (A name that people use mostly)?": "Business and incubation center",
+    "Type": "other",
+    "Latitude and longitude": "9.6217243, 41.8406803",
+    "Short relative location": "",
+    "id": 39
+  },
+  {
+    "Timestamp": "2026/12/15 2:16:19 pm GMT+3",
+    "Place name(block name)?": "Block 33",
+    "Nick name (A name that people use mostly)?": "College of natural and computational science",
+    "Type": "Block",
+    "Latitude and longitude": "9.6214849, 41.8410870",
+    "Short relative location": "",
+    "id": 40
+  },
+  {
+    "Timestamp": "2026/12/15 2:18:34 pm GMT+3",
+    "Place name(block name)?": "Block 34",
+    "Nick name (A name that people use mostly)?": "College of social science and humanities",
+    "Type": "Block",
+    "Latitude and longitude": "9.6211878, 41.8411598",
+    "Short relative location": "",
+    "id": 41
+  },
+  {
+    "Timestamp": "2026/12/15 2:20:24 pm GMT+3",
+    "Place name(block name)?": "Block 35",
+    "Nick name (A name that people use mostly)?": "Main cashier, finance, general service office",
+    "Type": "office",
+    "Latitude and longitude": "9.6209379, 41.8411202",
+    "Short relative location": "",
+    "id": 42
+  },
+  {
+    "Timestamp": "2026/12/15 2:24:13 pm GMT+3",
+    "Place name(block name)?": "Block 36",
+    "Nick name (A name that people use mostly)?": "College of entrepreneurship",
+    "Type": "Block",
+    "Latitude and longitude": "9.6209266, 41.8407873",
+    "Short relative location": "",
+    "id": 44
+  },
+  {
+    "Timestamp": "2026/12/15 2:25:04 pm GMT+3",
+    "Place name(block name)?": "Block 37",
+    "Nick name (A name that people use mostly)?": "College of business and economics",
+    "Type": "Block",
+    "Latitude and longitude": "9.6209197, 41.8404637",
+    "Short relative location": "",
+    "id": 45
+  },
+  {
+    "Timestamp": "2026/12/15 2:28:10 pm GMT+3",
+    "Place name(block name)?": "Block 39",
+    "Nick name (A name that people use mostly)?": "Senior cafe",
+    "Type": "cafeteria",
+    "Latitude and longitude": "9.6199951, 41.8411195",
+    "Short relative location": "",
+    "id": 46
   }
 ]
