@@ -10,6 +10,11 @@ body {
   display:flex;
   justify-content:center;
 }
+@media(max-width:768px){
+  body{
+    background:#000000 url("bg-mobile.png") center bottom/cover no-repeat;
+  }
+}
 
 .app {
   width:100%;
